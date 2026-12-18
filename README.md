@@ -113,11 +113,11 @@ python experiment.py kaggle.zip --output experiment_results
 
 Программа сохраняет:
 
-metrics.json — сводку по обоим сценариям, включая повторные прогоны;
+- **metrics.json** — сводку по обоим сценариям, включая повторные прогоны;
 
-test_series_heating.csv — тестовый ряд и оценки методов при нагреве;
+- **test_series_heating.csv** — тестовый ряд и оценки методов при нагреве;
 
-test_series_drift.csv — тестовый ряд и оценки методов при дрейфе влажности.
+- **test_series_drift.csv** — тестовый ряд и оценки методов при дрейфе влажности.
 
 Число повторов задаётся параметром --draws (по умолчанию 200).
 
@@ -136,17 +136,17 @@ python -m streamlit run app.py
 Окружение
 Расчёт выполнен в Python 3.12 с библиотеками:
 
-numpy 2.5.5
+- numpy 2.5.5
 
-pandas 3.0.1
+- pandas 3.0.1
 
-scipy 1.18.1
+- scipy 1.18.1
 
-joblib 1.6.0
+- joblib 1.6.0
 
-threadpoolctl 3.8.0
+- threadpoolctl 3.8.0
 
-scikit-learn 1.7.2
+- scikit-learn 1.7.2
 
 Те же значения таблицы 9 получены в Python 3.13 с numpy 2.5.4, pandas 2.3.3, scipy 1.18.1 и scikit-learn 1.9.1. Версии зафиксированы в requirements.txt.
 
