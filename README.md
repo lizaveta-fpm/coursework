@@ -108,7 +108,8 @@ python -m pip install -r requirements.txt
 
 ### 3. Запуск эксперимента
 ```bash
-python experiment.py kaggle.zip --output experiment_results```
+python experiment.py kaggle.zip --output experiment_results
+```
 
 Программа сохраняет:
 
@@ -122,12 +123,14 @@ test_series_drift.csv — тестовый ряд и оценки методов
 
 ### 4. Запуск тестов
 ```bash
-python -m pytest test_experiment.py```
+python -m pytest test_experiment.py
+```
 Тесты проверяют правило открытия и закрытия тревог, расстановку эпизодов, разметку внесённых интервалов и эталонные значения из курсовой.
 
 ### 5. Запуск приложения Streamlit
 ```bash
-python -m streamlit run app.py```
+python -m streamlit run app.py
+```
 Для повторения таблиц 9–11 выберите тип отклонения, множитель 1,00 и 99-й процентиль. Таблица 12 воспроизводится на вкладке «Устойчивость» при 200 повторах.
 
 Окружение
